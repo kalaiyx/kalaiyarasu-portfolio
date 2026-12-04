@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Animation: GSAP + ScrollTrigger through `useGsap` in `src/hooks/use-gsap.ts` (scoped context, reverted on unmount, skips motion for reduced-motion users). Why: one cleanup path and no stray triggers.
+- Locomotive Scroll is loaded with a dynamic import inside an effect (`useSmoothScroll`); never import it statically. Why: it needs the browser and the page is server-rendered.
+- Parallax (`data-scroll-speed`) goes on a wrapper and GSAP tweens on its child. Why: both write `transform` and would overwrite each other.
+- Contact details and outbound links live in `src/lib/site.ts`; components never hard-code them. Why: nav, contact and footer must agree.
+- Anything random (particles, stars) uses fixed values at render and randomness only inside effects. Why: server and browser markup must match.
