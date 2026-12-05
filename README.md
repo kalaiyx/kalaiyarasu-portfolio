@@ -1,26 +1,12 @@
 # Kalaiyarasu Glowfolio
 
-Implement exactly the screenshot and nothing else
+Personal portfolio website with a loading screen, 3D hero, about section and projects.
 
-This project was built with [Lovable](https://lovable.dev).
+🔗 **Live site:** [https://kalaiyarasu-glowfolio.lovable.app](https://kalaiyarasu-glowfolio.lovable.app)
 
-**Live app**: https://kalaiyarasu-glowfolio.lovable.app
+## Tech
+React, TypeScript, Vite, Tailwind CSS
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b3114c87-bb03-498e-940c-e6b43fda9ca9).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
+## Run locally
 npm i
 npm run dev
-```
