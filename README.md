@@ -1,4 +1,4 @@
-# Kalaiyarasu Glowfolio
+# Kalaiyarasu portfolio
 
 Personal portfolio website with a loading screen, 3D hero, about section and projects.
 
